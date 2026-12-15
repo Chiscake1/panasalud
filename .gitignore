@@ -1,0 +1,11 @@
+.env
+.*.swp
+.*.swo
+/vendor/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/docs/
+*.zip
+
+/docs/
+*.zip

@@ -1,0 +1,19 @@
+{
+    "name": "panasalud/panasalud-prueba",
+    "description": "Primera entrega segura de autenticacion para Panasalud",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "phpmailer/phpmailer": "^6.10",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Panasalud\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": false
+    }
+}
